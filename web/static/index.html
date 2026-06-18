@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RAG Ассистент</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="header-content">
+        <div class="logo">
+          <span class="logo-icon">◆</span>
+          <div>
+            <h1>RAG Ассистент</h1>
+            <p>Retrieval-Augmented Generation · OpenAI</p>
+          </div>
+        </div>
+        <div class="stats" id="stats">
+          <span class="stat-item">Документов: —</span>
+          <span class="stat-item">Кеш: —</span>
+        </div>
+      </div>
+    </header>
+
+    <main class="chat" id="chat">
+      <div class="welcome">
+        <h2>Задайте вопрос по базе знаний</h2>
+        <p>Ассистент ищет релевантные документы и формирует ответ на их основе.</p>
+        <div class="suggestions">
+          <button type="button" class="suggestion">Что такое машинное обучение?</button>
+          <button type="button" class="suggestion">Что такое RAG?</button>
+          <button type="button" class="suggestion">Что такое кеширование?</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="input-area">
+      <form id="chat-form" class="input-form">
+        <textarea
+          id="question-input"
+          placeholder="Введите ваш вопрос..."
+          rows="1"
+          maxlength="2000"
+          required
+        ></textarea>
+        <button type="submit" id="send-btn" aria-label="Отправить">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+            <path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/>
+          </svg>
+        </button>
+      </form>
+    </footer>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
